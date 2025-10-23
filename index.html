@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Igor Parizotti — Portfólio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #f7f8fb, #e3f2fd);
+    color: #111217;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+  header { text-align: center; margin-bottom: 40px; }
+
+  .avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e9eef8, #dbe3f0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #6b7280;
+    font-size: 28px;
+    margin: 0 auto 16px;
+    transition: transform 0.4s ease;
+  }
+  .avatar:hover { transform: scale(1.1); }
+
+  h1 { font-size: 32px; margin-bottom: 8px; }
+  .subtitle { color: #555; max-width: 700px; margin: 0 auto 20px; font-size: 16px; }
+
+  .top-actions {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 30px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid #cfd6eb;
+    text-decoration: none;
+    color: #111217;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  .btn:hover { background: #e1edff; }
+
+  .btn-primary {
+    background: #0b5fff;
+    color: #fff;
+    border: none;
+  }
+  .btn-primary:hover { background: #0946cc; }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+
+  .tab-btn {
+    padding: 10px 18px;
+    border-radius: 12px;
+    border: none;
+    background: #eef2ff;
+    color: #0b5fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .tab-btn:hover { background: #dbe3f0; }
+  .tab-btn.active {
+    background: #0b5fff;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .tab-content {
+    display: none;
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    animation: fadeIn 0.5s ease;
+    margin-bottom: 20px;
+  }
+  .tab-content.active { display: block; }
+
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+  ul { padding-left: 20px; margin-top: 10px; }
+
+  .skill {
+    margin: 12px 0;
+  }
+  .skill-name { font-weight: 600; margin-bottom: 4px; }
+  .skill-bar {
+    height: 12px;
+    background: #eef2ff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .skill-bar-fill {
+    height: 100%;
+    background: #0b5fff;
+    width: 0;
+    border-radius: 8px;
+    transition: width 1s ease;
+  }
+
+  .cert-card {
+    background: #eef2ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 10px 0;
+    transition: transform 0.3s ease;
+  }
+  .cert-card:hover { transform: translateY(-4px); }
+
+  footer { text-align: center; color: #6b7280; margin-top: 50px; font-size: 13px; }
+
+  a { color: #0b5fff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 24px; }
+    .subtitle { font-size: 14px; }
+    .avatar { width: 80px; height: 80px; font-size: 22px; }
+    .tab-btn, .btn { padding: 8px 12px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="avatar">IP</div>
+    <h1>Igor Parizotti</h1>
+    <p class="subtitle">
+      Estudante de Gestão em TI — apaixonado por programação, análise de dados e segurança da informação
+    </p>
+    <div class="top-actions">
+      <a class="btn" href="mailto:igorparizotti@gmail.com">Contato</a>
+      <a class="btn" href="https://www.linkedin.com/in/igor-parizotti" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="resumo">Resumo</button>
+    <button class="tab-btn" data-tab="experiencia">Experiência</button>
+    <button class="tab-btn" data-tab="formacao">Formação</button>
+    <button class="tab-btn" data-tab="habilidades">Habilidades</button>
+    <button class="tab-btn" data-tab="certificacoes">Certificações</button>
+    <button class="tab-btn" data-tab="contato">Contato</button>
+  </nav>
+
+  <!-- ABA RESUMO -->
+  <section id="resumo" class="tab-content active">
+    <p>Sou Igor Parizotti, estudante de Gestão em TI, com forte interesse em programação, análise de dados e segurança da informação.</p>
+    <p>Experiência prática em atendimento ao público, suporte administrativo e utilização de sistemas internos em empresas de grande porte.</p>
+    <p>Sou proativo, organizado e motivado a aprender novas tecnologias, aplicando conhecimentos para resolver problemas e otimizar processos.</p>
+    <p>Atuo em projetos acadêmicos e pessoais envolvendo Python, análise de dados com Excel e Power BI, e estudos em Inteligência Artificial.</p>
+    <p>Objetivo: integrar uma equipe de TI que valorize inovação, colaboração e aprimoramento contínuo, contribuindo com soluções eficientes e seguras.</p>
+  </section>
+
+  <!-- ABA EXPERIÊNCIA -->
+  <section id="experiencia" class="tab-content">
+    <p><strong>Operador de Atendimento — Grupo Fleury</strong><br>Jan 2023 – Set 2025</p>
+    <ul>
+      <li>Abertura e acompanhamento de exames via sistema interno, garantindo precisão e agilidade.</li>
+      <li>Apoio administrativo no fluxo de atendimento, organização de agendas e arquivos.</li>
+      <li>Resolução de problemas e atendimento ao público mantendo alto padrão de qualidade.</li>
+      <li>Suporte à equipe de TI para ajustes em sistemas internos e melhorias de processos.</li>
+      <li>Treinamento de novos colaboradores para utilização de sistemas e protocolos internos.</li>
+    </ul>
+  </section>
+
+  <!-- ABA FORMAÇÃO -->
+  <section id="formacao" class="tab-content">
+    <p><strong>Centro Universitário Fundação Santo André</strong><br>Gestão de Tecnologia da Informação<br>Jan 2025 – Dez 2026</p>
+    <ul>
+      <li>Lógica de Programação — Fundação Bradesco (2025)</li>
+      <li>Excel Avançado — Fundação Bradesco (2025)</li>
+      <li>Inteligência Artificial — Fundação Bradesco (2025)</li>
+      <li>Banco de Dados — Fundação Bradesco (2025)</li>
+    </ul>
+  </section>
+
+  <!-- ABA HABILIDADES -->
+  <section id="habilidades" class="tab-content">
+    <div class="skill">
+      <div class="skill-name">Python</div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-level="90%"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Excel Avançado</div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-level="85%"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Power BI</div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-level="80%"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Banco de Dados</div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-level="75%"></div></div>
+    </div>
+  </section>
+
+  <!-- ABA CERTIFICAÇÕES -->
+  <section id="certificacoes" class="tab-content">
+    <div class="cert-card"><strong>Modelagem de Dados</strong> — 8h — 01/08/2025</div>
+    <div class="cert-card"><strong>Administrando Banco de Dados</strong> — 15h — 01/08/2025</div>
+    <div class="cert-card"><strong>Implementando Banco de Dados</strong> — 15h — 01/08/2025</div>
+    <div class="cert-card"><strong>Trilha de Conhecimento Banco de Dados</strong> — 38h — 01/08/2025</div>
+    <div class="cert-card"><strong>Inteligência Artificial e Cultura Digital</strong> — 20h — 24/07/2025</div>
+    <div class="cert-card"><strong>Microsoft Excel 2016 — Avançado</strong> — 30h — 24/05/2025</div>
+  </section>
+
+  <!-- ABA CONTATO -->
+  <section id="contato" class="tab-content">
+    <p><strong>Endereço:</strong> Rua Xingu 823, Santo André, SP, 09060-050</p>
+    <p><strong>Telefone:</strong> +55 11 92062-9367</p>
+    <p><strong>Email:</strong> <a href="mailto:igorparizotti@gmail.com">igorparizotti@gmail.com</a></p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/igor-parizotti" target="_blank">linkedin.com/in/igor-parizotti</a></p>
+  </section>
+
+  <footer>
+    © 2025 Igor Parizotti — Todos os direitos reservados
+  </footer>
+</div>
+
+<script>
+  // Tabs
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabContents = document.querySelectorAll('.tab-content');
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      tabButtons.forEach(b => b.classList.remove('active'));
+      tabContents.forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(target).classList.add('active');
+    });
+  });
+
+  // Animação de skills
+  window.addEventListener('DOMContentLoaded', () => {
+    const fills = document.querySelectorAll('.skill-bar-fill');
+    fills.forEach(fill => {
+      const level = fill.dataset.level;
+      setTimeout(() => { fill.style.width = level; }, 300);
+    });
+  });
+</script>
+</body>
+</html>
